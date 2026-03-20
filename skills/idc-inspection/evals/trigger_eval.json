@@ -1,0 +1,20 @@
+[
+  {"query": "刚从青岛恒星机房回来，UPS双路，柴发两台储油40方，空调N+1，15个运维人员，帮我写个巡检报告", "should_trigger": true},
+  {"query": "今天去了个机房看了下设备情况，单路UPS一台柴发30个柜子就两个人看着，帮我整理一下", "should_trigger": true},
+  {"query": "我刚看完大连东软B3机房，328个柜子国A认证，帮我出个汇报文档", "should_trigger": true},
+  {"query": "机房巡检完了，电力双路空调N+1储油50方能撑10小时，产权自有跑了十年没出过事，出个报告给领导看", "should_trigger": true},
+  {"query": "帮我把昨天去北京那个IDC机房看的情况整理成正式的巡检汇报，我口述你来写", "should_trigger": true},
+  {"query": "上周去了武清产业园的pop机房巡检，设备比较旧UPS单路的，维保也不太行，需要出个风险评估报告", "should_trigger": true},
+  {"query": "我有个机房的巡检数据，温度湿度电力这些都记了，你帮我归纳成一份可以发给甲方的正式报告", "should_trigger": true},
+  {"query": "今天去数据中心现场看了下柴发维保情况和空调冗余，回来要写个巡检报告但不知道怎么组织结构", "should_trigger": true},
+  {"query": "帮我写一个Python脚本来监控机房温度和湿度", "should_trigger": false},
+  {"query": "我们公司要建一个新的IDC机房，帮我做个选址方案", "should_trigger": false},
+  {"query": "帮我整理一下这个Excel表格里的机房资产清单数据", "should_trigger": false},
+  {"query": "写一份IDC机房的运维管理制度文档", "should_trigger": false},
+  {"query": "帮我算一下这个机房的PUE值，电费数据在这个CSV里", "should_trigger": false},
+  {"query": "我要做一个机房监控大屏的dashboard，用React写前端", "should_trigger": false},
+  {"query": "帮我比较一下阿里云和腾讯云的IDC服务价格", "should_trigger": false},
+  {"query": "我们机房的网络拓扑图需要重新画一下，用什么工具比较好", "should_trigger": false},
+  {"query": "帮我写一份机房搬迁方案，从A机房迁到B机房的割接步骤", "should_trigger": false},
+  {"query": "分析一下这个机房的SLA合同条款有没有什么问题", "should_trigger": false}
+]
